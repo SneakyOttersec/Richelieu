@@ -49,13 +49,6 @@
     "type": "STORY"
   },
   {
-    "title": "Ray-Ban Heir Rejects $3.9 Billion Offer for Stake in Family Firm",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/ray-ban-heir-rejects-3-112933496.html",
-    "publisher": "Bloomberg",
-    "date": "2026-10-29T11:29:33Z",
-    "type": "STORY"
-  },
-  {
     "title": "The family dispute threatening to upend Ray-Ban’s global empire",
     "link": "https://www.telegraph.co.uk/business/2026/10/25/the-personal-dispute-threatening-to-upend-ray-bans-global-e/",
     "publisher": "The Telegraph",
@@ -67,6 +60,13 @@
     "link": "https://uk.finance.yahoo.com/news/family-dispute-threatening-upend-ray-100000596.html",
     "publisher": "The Telegraph",
     "date": "2026-10-25T10:00:00Z",
+    "type": "STORY"
+  },
+  {
+    "title": "S&P upgrades EssilorLuxottica to ’A+’ on strength of medtech pivot",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/p-upgrades-essilorluxottica-strength-medtech-134226128.html",
+    "publisher": "Investing.com",
+    "date": "2026-10-23T13:42:26Z",
     "type": "STORY"
   }
 ]
