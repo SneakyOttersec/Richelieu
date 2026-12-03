@@ -1,5 +1,12 @@
 [
   {
+    "title": "European Stock Indexes All Higher as AI Stocks Rally",
+    "link": "https://www.wsj.com/finance/stocks/nikkei-rises-0-3-led-by-ai-related-stocks-7dfcf8fc?siteid=yhoof2&yptr=yahoo",
+    "publisher": "The Wall Street Journal",
+    "date": "2026-12-03T08:27:00Z",
+    "type": "STORY"
+  },
+  {
     "title": "European Chip Stocks Mixed After Jensen Huang’s Capitol Hill Appearance",
     "link": "https://www.wsj.com/finance/stocks/bearish-bets-could-fuel-hang-seng-kospi-rally-b5748b06?siteid=yhoof2&yptr=yahoo",
     "publisher": "The Wall Street Journal",
@@ -60,13 +67,6 @@
     "link": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-close-sharply-lower-164711944.html",
     "publisher": "MT Newswires",
     "date": "2026-11-20T16:47:11Z",
-    "type": "STORY"
-  },
-  {
-    "title": "European Tech Stocks Tumble as AI Selloff Intensifies",
-    "link": "https://www.wsj.com/finance/stocks/nikkei-falls-2-9-dragged-by-chip-metals-stocks-0601645e?siteid=yhoof2&yptr=yahoo",
-    "publisher": "The Wall Street Journal",
-    "date": "2026-11-20T09:02:00Z",
     "type": "STORY"
   }
 ]
