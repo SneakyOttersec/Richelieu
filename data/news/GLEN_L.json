@@ -1,12 +1,5 @@
 [
   {
-    "title": "FTSE 100 today: Stocks rally as miners, Weir lead; Berkeley slumps",
-    "link": "https://finance.yahoo.com/markets/world-indices/articles/ftse-100-today-stocks-edge-085009162.html",
-    "publisher": "Investing.com",
-    "date": "2026-12-02T08:50:09Z",
-    "type": "STORY"
-  },
-  {
     "title": "Why Did Glencore (LSE:GLEN) Shares Climb Today?",
     "link": "https://finance.yahoo.com/markets/stocks/articles/why-did-glencore-lse-glen-221059202.html",
     "publisher": "Simply Wall St.",
@@ -67,6 +60,13 @@
     "link": "https://www.proactiveinvestors.com/companies/news/1102325/deutsche-bank-cuts-price-targets-on-13-miners-and-upgrades-norsk-hydro-to-buy-1102325.html",
     "publisher": "Proactive",
     "date": "2026-11-24T09:45:00Z",
+    "type": "STORY"
+  },
+  {
+    "title": "Empower signs lithium offtake deal with Glencore",
+    "link": "https://www.mining-technology.com/news/empower-lithium-offtake-deal-glencore/",
+    "publisher": "Mining Technology",
+    "date": "2026-11-24T09:27:34Z",
     "type": "STORY"
   }
 ]
