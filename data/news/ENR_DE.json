@@ -1,5 +1,19 @@
 [
   {
+    "title": "London’s FTSE 100 Extends Gains, on Pace for Record",
+    "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-0-chip-stocks-lead-gains-e2c2048a?siteid=yhoof2&yptr=yahoo",
+    "publisher": "The Wall Street Journal",
+    "date": "2026-12-07T10:02:00Z",
+    "type": "STORY"
+  },
+  {
+    "title": "Fermi America begins construction on Firebirds gas power plant",
+    "link": "https://www.power-technology.com/news/fermi-america-construction-firebirds-power-plant/",
+    "publisher": "Power Technology",
+    "date": "2026-12-07T08:52:59Z",
+    "type": "STORY"
+  },
+  {
     "title": "Europe's STOXX 600 ends slightly higher as defence, tech offset financials' slide",
     "link": "https://finance.yahoo.com/markets/stocks/articles/european-shares-gain-industrials-tech-082811434.html",
     "publisher": "Reuters",
@@ -53,20 +67,6 @@
     "link": "https://finance.yahoo.com/energy/articles/siemens-energy-shares-jump-3-091542739.html",
     "publisher": "Investing.com",
     "date": "2026-11-26T09:15:42Z",
-    "type": "STORY"
-  },
-  {
-    "title": "European Indexes Open Sharply Higher After U.S. Recovery",
-    "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-3-led-by-chip-metals-stocks-3b7004c9?siteid=yhoof2&yptr=yahoo",
-    "publisher": "The Wall Street Journal",
-    "date": "2026-11-26T08:35:00Z",
-    "type": "STORY"
-  },
-  {
-    "title": "Where to Find Bargains After the AI Power Boom Reality Check",
-    "link": "https://www.wsj.com/finance/where-to-find-bargains-after-the-ai-power-boom-reality-check-a6be0739?siteid=yhoof2&yptr=yahoo",
-    "publisher": "The Wall Street Journal",
-    "date": "2026-11-25T10:30:00Z",
     "type": "STORY"
   }
 ]

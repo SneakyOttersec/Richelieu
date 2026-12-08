@@ -28,13 +28,6 @@
     "type": "STORY"
   },
   {
-    "title": "Airlines bet that more premium offerings will boost profits",
-    "link": "https://finance.yahoo.com/small-business/articles/airlines-bet-more-premium-offerings-013750440.html",
-    "publisher": "AFP",
-    "date": "2026-11-08T01:37:50Z",
-    "type": "STORY"
-  },
-  {
     "title": "After Elizabeth Holmes Ate His Product, Everything Changed for His Business: ‘This Publicity, It’s in the Millions of Dollars’",
     "link": "https://www.entrepreneur.com/business-news/after-elizabeth-holmes-ate-his-product-everything-changed-for-his-business",
     "publisher": "Entrepreneur",
@@ -67,6 +60,13 @@
     "link": "https://www.just-auto.com/news/michelin-sales-down-first-nine-months-2026/",
     "publisher": "Just Auto",
     "date": "2026-10-22T13:11:43Z",
+    "type": "STORY"
+  },
+  {
+    "title": "Michelin Shares Drop on Weaker Volumes",
+    "link": "https://www.wsj.com/business/earnings/michelin-shares-drop-on-weaker-volumes-122be028?siteid=yhoof2&yptr=yahoo",
+    "publisher": "The Wall Street Journal",
+    "date": "2026-10-21T08:32:00Z",
     "type": "STORY"
   }
 ]
