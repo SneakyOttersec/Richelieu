@@ -1,9 +1,30 @@
 [
   {
-    "title": "Asian stocks advance after Nvidia and other AI stocks drag Wall St lower",
-    "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-nvidia-other-051009080.html",
+    "title": "Asian stocks fall despite a rebound in technology shares on Wall Street",
+    "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-fall-despite-rebound-043417214.html",
     "publisher": "Associated Press",
-    "date": "2026-12-08T05:10:09Z",
+    "date": "2026-12-09T04:34:17Z",
+    "type": "STORY"
+  },
+  {
+    "title": "Asian shares dip on tech losses as Nvidia, Fed jitters weigh",
+    "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-dip-tech-losses-022918521.html",
+    "publisher": "Reuters",
+    "date": "2026-12-09T04:04:55Z",
+    "type": "STORY"
+  },
+  {
+    "title": "SoftBank Group Stocks Jump 7.52% as Tokyo's AI Trade Snaps Back",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/softbank-group-stocks-jump-7-184549925.html",
+    "publisher": "GuruFocus.com",
+    "date": "2026-12-08T18:45:49Z",
+    "type": "STORY"
+  },
+  {
+    "title": "Applied Materials Stocks Fall 2.97% as Export Bills Target China Equipment Sales",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-stocks-fall-2-182919299.html",
+    "publisher": "GuruFocus.com",
+    "date": "2026-12-08T18:29:19Z",
     "type": "STORY"
   },
   {
@@ -46,27 +67,6 @@
     "link": "https://finance.yahoo.com/markets/stocks/articles/advantest-stocks-jump-6-00-180609580.html",
     "publisher": "GuruFocus.com",
     "date": "2026-11-30T18:06:09Z",
-    "type": "STORY"
-  },
-  {
-    "title": "SoftBank Group Stocks Jump 7.32% as AI Rebound Lifts Tokyo After a 14.83% Rout",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/softbank-group-stocks-jump-7-184827003.html",
-    "publisher": "GuruFocus.com",
-    "date": "2026-11-26T18:48:27Z",
-    "type": "STORY"
-  },
-  {
-    "title": "Global markets rebound as tech shares recover and tariff fears ease",
-    "link": "https://www.euronews.com/2026/11/26/anxiety-over-the-ai-boom-and-inflation-drags-wall-street-lower",
-    "publisher": "Euronews",
-    "date": "2026-11-26T10:07:16Z",
-    "type": "STORY"
-  },
-  {
-    "title": "Why My Analysis Points to Nearly 40% Semiconductor Equipment Growth in 2026",
-    "link": "https://247wallst.com/investing/2026/11/25/why-my-analysis-points-to-nearly-40-semiconductor-equipment-growth-in-2026/",
-    "publisher": "24/7 Wall St.",
-    "date": "2026-11-25T23:42:34Z",
     "type": "STORY"
   }
 ]

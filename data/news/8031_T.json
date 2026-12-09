@@ -1,12 +1,5 @@
 [
   {
-    "title": "Nikkei Falls 1.1%, Dragged by Electronics Makers, Trading Houses",
-    "link": "https://www.wsj.com/finance/stocks/nikkei-falls-1-1-dragged-by-electronics-makers-trading-houses-12019405?siteid=yhoof2&yptr=yahoo",
-    "publisher": "The Wall Street Journal",
-    "date": "2026-12-08T00:23:00Z",
-    "type": "STORY"
-  },
-  {
     "title": "Why Buffett Backed Japanese Value Stocks Are Drawing Fresh Investor Attention",
     "link": "https://finance.yahoo.com/markets/stocks/articles/why-buffett-backed-japanese-value-101119051.html",
     "publisher": "Simply Wall St.",
@@ -67,6 +60,13 @@
     "link": "https://finance.yahoo.com/markets/stocks/articles/mitsy-itt-better-value-stock-144002694.html",
     "publisher": "Zacks",
     "date": "2026-10-28T14:40:02Z",
+    "type": "STORY"
+  },
+  {
+    "title": "Penske Automotive accepts offer, will be bought out",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/penske-automotive-accepts-offer-bought-184648834.html",
+    "publisher": "FreightWaves",
+    "date": "2026-10-15T18:46:48Z",
     "type": "STORY"
   }
 ]
