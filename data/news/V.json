@@ -1,10 +1,59 @@
 [
   {
+    "title": "EU institutions agree on legal framework for digital euro",
+    "link": "https://finance.yahoo.com/economy/policy/articles/eu-institutions-agree-legal-framework-031645523.html",
+    "publisher": "Reuters",
+    "date": "2026-12-10T03:23:32Z",
+    "type": "STORY"
+  },
+  {
+    "title": "Here’s Why Visa is Among the Stocks Billionaire Seth Klarman Trusts With Nearly His Entire 13F Portfolio",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/why-visa-among-stocks-billionaire-230123255.html",
+    "publisher": "Insider Monkey",
+    "date": "2026-12-09T23:01:23Z",
+    "type": "STORY"
+  },
+  {
+    "title": "Visa (V) Stock Looks Near Fair Value Today",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/visa-v-stock-looks-near-171128552.html",
+    "publisher": "Simply Wall St.",
+    "date": "2026-12-09T17:11:28Z",
+    "type": "STORY"
+  },
+  {
+    "title": "Visa (V) Powers New AI Agent Payments Layer",
+    "link": "https://finance.yahoo.com/technology/ai/articles/visa-v-powers-ai-agent-161007466.html",
+    "publisher": "Simply Wall St.",
+    "date": "2026-12-09T16:10:07Z",
+    "type": "STORY"
+  },
+  {
+    "title": "Visa CEO rips card rate cap idea",
+    "link": "https://www.paymentsdive.com/news/visa-ceo-rips-card-rate-cap-idea/876814/",
+    "publisher": "Payments Dive",
+    "date": "2026-12-09T14:36:00Z",
+    "type": "STORY"
+  },
+  {
+    "title": "6 Dow Giants Quietly Turn October Breakouts Into Solid Gains",
+    "link": "https://www.investors.com/news/dow-jones-stocks-turn-breakouts-into-stellar-gains/?src=A00220&yptr=yahoo",
+    "publisher": "Investor's Business Daily",
+    "date": "2026-12-09T13:04:58Z",
+    "type": "STORY"
+  },
+  {
     "title": "Visa CEO: U.S. Payment Volume Up 10% as Consumer Spending Holds Firm",
     "link": "https://www.marketbeat.com/instant-alerts/event-visa-ceo-us-payment-volume-up-10-as-consumer-spending-holds-firm-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance",
     "publisher": "MarketBeat",
     "date": "2026-12-08T23:12:10Z",
     "type": "STORY"
+  },
+  {
+    "title": "Visa's Dan Roesbery on Stablecoins, Open USD and the Future of Money Movement",
+    "link": "https://finance.yahoo.com/video/visas-dan-roesbery-stablecoins-open-201554026.html",
+    "publisher": "NYSE",
+    "date": "2026-12-08T20:15:54Z",
+    "type": "VIDEO"
   },
   {
     "title": "Fintech stock picks: Intuit, Visa and Mastercard compared on fundamentals",
@@ -18,55 +67,6 @@
     "link": "https://finance.yahoo.com/markets/stocks/articles/visa-vs-mastercard-pairs-trade-201027409.html",
     "publisher": "Investing.com",
     "date": "2026-12-08T20:10:27Z",
-    "type": "STORY"
-  },
-  {
-    "title": "This ETF Keeps About 100 of the S&P 500’s Highest-Quality Companies. Mastercard and Visa, Not Nvidia, Are Its Biggest Holdings",
-    "link": "https://247wallst.com/investing/etf/2026/12/08/this-etf-keeps-about-100-of-the-sp-500s-highest-quality-companies-mastercard-and-visa-not-nvidia-are-its-biggest-holdings/",
-    "publisher": "24/7 Wall St.",
-    "date": "2026-12-08T15:33:08Z",
-    "type": "STORY"
-  },
-  {
-    "title": "Mastercard Stock Just Hit a Record While the Market Fell. Time to Take Profits?",
-    "link": "https://247wallst.com/investing/2026/12/08/mastercard-stock-just-hit-a-record-while-the-market-fell-time-to-take-profits/",
-    "publisher": "24/7 Wall St.",
-    "date": "2026-12-08T15:08:15Z",
-    "type": "STORY"
-  },
-  {
-    "title": "CPI Card Group Secures Exclusive Three-Year Card Production and Fulfilment Agreement With PrePaidUSA",
-    "link": "https://investorshub.advfn.com/market-news/article/41460/cpi-card-group-secures-exclusive-three-year-card-production-and-fulfilment-agreement-with-prepaidusa",
-    "publisher": "InvestorsHub",
-    "date": "2026-12-08T14:58:06Z",
-    "type": "STORY"
-  },
-  {
-    "title": "Why 1 Billionaire Investor Has Nearly 50% of His Portfolio in These 4 Stocks",
-    "link": "https://www.fool.com/investing/2026/12/08/why-1-billionaire-investor-has-nearly-50-of-his-portfolio-in-these-4-stocks/",
-    "publisher": "Motley Fool",
-    "date": "2026-12-08T13:20:02Z",
-    "type": "STORY"
-  },
-  {
-    "title": "Investors Heavily Search Visa Inc. (V): Here is What You Need to Know",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-visa-inc-130005283.html",
-    "publisher": "Zacks",
-    "date": "2026-12-08T13:00:05Z",
-    "type": "STORY"
-  },
-  {
-    "title": "5 Big Funds Bought O’Reilly Automotive Last Quarter, While 7 Sold. Who’s Right?",
-    "link": "https://www.tikr.com/blog/oreilly-automotive-stock-big-funds-bought-vs-sold-who-is-right?ref=yahoofinance&tlnk=yf-261208-9hgr6pq3",
-    "publisher": "TIKR",
-    "date": "2026-12-08T11:41:06Z",
-    "type": "STORY"
-  },
-  {
-    "title": "Tempo Announces Post-Quantum Alliance With Stripe, Coinbase and Uniswap",
-    "link": "https://www.cryptoprowl.com/releases/tempo-announces-post-quantum-alliance-with-stripe-coinbase-and-uniswap-8270",
-    "publisher": "CryptoProwl",
-    "date": "2026-12-08T03:44:00Z",
     "type": "STORY"
   }
 ]

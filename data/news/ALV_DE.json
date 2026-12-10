@@ -1,5 +1,12 @@
 [
   {
+    "title": "Financial Services Roundup: Market Talk",
+    "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-3e6a4ae0?siteid=yhoof2&yptr=yahoo",
+    "publisher": "The Wall Street Journal",
+    "date": "2026-12-09T22:04:00Z",
+    "type": "STORY"
+  },
+  {
     "title": "Allianz UK and Sainsbury’s Money launch car and home insurance",
     "link": "https://www.lifeinsuranceinternational.com/news/allianz-uk-and-sainsburys-money-launch-car-and-home-insurance/",
     "publisher": "Life Insurance International",
@@ -60,13 +67,6 @@
     "link": "https://finance.yahoo.com/markets/stocks/articles/allianz-q3-profit-beats-forecasts-070401119.html",
     "publisher": "Investing.com",
     "date": "2026-11-12T07:04:01Z",
-    "type": "STORY"
-  },
-  {
-    "title": "A 50-Basis-Point Fed Hike Was Unthinkable – After CPI, Economists Can't Rule It Out",
-    "link": "https://www.benzinga.com/markets/macro-economic-events/26/11/63106031/50-basis-point-fed-hike-october-cpi-waller-treasury-yields?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
-    "publisher": "Benzinga Prediction Markets",
-    "date": "2026-11-10T17:05:19Z",
     "type": "STORY"
   }
 ]
