@@ -1,5 +1,61 @@
 [
   {
+    "title": "Eco Atlantic starts 3D seismic survey offshore Namibia",
+    "link": "https://www.offshore-technology.com/news/eco-atlantic-3d-seismic-survey-offshore-namibia/",
+    "publisher": "Offshore Technology",
+    "date": "2026-12-11T10:50:26Z",
+    "type": "STORY"
+  },
+  {
+    "title": "Market Chatter: Chevron, Exxon Mobil, Other Oil Majors Fall Premarket as Crude Prices Drop on Iran De-Escalation Hopes",
+    "link": "https://finance.yahoo.com/energy/articles/market-chatter-chevron-exxon-mobil-104355172.html",
+    "publisher": "MT Newswires",
+    "date": "2026-12-11T10:43:55Z",
+    "type": "STORY"
+  },
+  {
+    "title": "Goldman Sachs outlines five key themes shaping European oil majors in 2027",
+    "link": "https://finance.yahoo.com/energy/articles/goldman-sachs-outlines-five-key-082234983.html",
+    "publisher": "Investing.com",
+    "date": "2026-12-11T08:22:34Z",
+    "type": "STORY"
+  },
+  {
+    "title": "Oil and gas industry reaps $1 trillion windfall from Iran war, Wood Mackenzie says",
+    "link": "https://finance.yahoo.com/markets/article/oil-and-gas-industry-reaps-1-trillion-windfall-from-iran-war-wood-mackenzie-says-192447514.html",
+    "publisher": "Yahoo Finance",
+    "date": "2026-12-10T19:24:47Z",
+    "type": "STORY"
+  },
+  {
+    "title": "Energy & Utilities Roundup: Market Talk",
+    "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-958754c2?siteid=yhoof2&yptr=yahoo",
+    "publisher": "The Wall Street Journal",
+    "date": "2026-12-10T21:56:00Z",
+    "type": "STORY"
+  },
+  {
+    "title": "A $3.1 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
+    "link": "https://www.tikr.com/blog/a-3-1-billion-fund-bought-these-3-dividend-stocks-last-quarter?ref=yahoofinancedividend&tlnk=yf-261210-mcx632r7",
+    "publisher": "TIKR",
+    "date": "2026-12-10T16:06:38Z",
+    "type": "STORY"
+  },
+  {
+    "title": "BP Set for 'Meaningful' Share Buybacks in H2 2027, 2028, RBC Says",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/bp-set-apos-meaningful-apos-155346514.html",
+    "publisher": "MT Newswires",
+    "date": "2026-12-10T15:53:46Z",
+    "type": "STORY"
+  },
+  {
+    "title": "BP Stock Trades at a Discount: A Buying Opportunity or a Value Trap?",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/bp-stock-trades-discount-buying-131500537.html",
+    "publisher": "Zacks",
+    "date": "2026-12-10T13:15:00Z",
+    "type": "STORY"
+  },
+  {
     "title": "BP (LSE:BP.) Registers UK Companies For Azerbaijan’s Babek Gas Prospect",
     "link": "https://finance.yahoo.com/energy/articles/bp-lse-bp-registers-uk-020652139.html",
     "publisher": "Simply Wall St.",
@@ -11,62 +67,6 @@
     "link": "https://www.fool.com/earnings/takeaways/2026/12/08/bp-3-key-takeaways-for-long-term-investors/",
     "publisher": "Motley Fool",
     "date": "2026-12-08T19:13:07Z",
-    "type": "STORY"
-  },
-  {
-    "title": "RBC Says Shell Could Raise Its Dividend 20% and Restore Its Pre-Pandemic Payout",
-    "link": "https://247wallst.com/investing/2026/12/08/rbc-says-shell-could-raise-its-dividend-20-and-restore-its-pre-pandemic-payout/",
-    "publisher": "24/7 Wall St.",
-    "date": "2026-12-08T12:47:48Z",
-    "type": "STORY"
-  },
-  {
-    "title": "Sector Update: Energy Stocks Fall Late Afternoon",
-    "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-fall-afternoon-210009750.html",
-    "publisher": "MT Newswires",
-    "date": "2026-12-07T21:00:09Z",
-    "type": "STORY"
-  },
-  {
-    "title": "Sector Update: Energy Stocks Edge Higher Monday Afternoon",
-    "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-higher-184036183.html",
-    "publisher": "MT Newswires",
-    "date": "2026-12-07T18:40:36Z",
-    "type": "STORY"
-  },
-  {
-    "title": "BP Secures New Venezuela License: Here's How It Fuels Upstream Growth",
-    "link": "https://finance.yahoo.com/energy/articles/bp-secures-venezuela-license-heres-153700425.html",
-    "publisher": "Zacks",
-    "date": "2026-12-07T15:37:00Z",
-    "type": "STORY"
-  },
-  {
-    "title": "European oil stocks face normalisation as JP Morgan upgrades OMV",
-    "link": "https://www.proactiveinvestors.com/companies/news/1103059/european-oil-stocks-face-normalisation-as-jp-morgan-upgrades-omv-1103059.html",
-    "publisher": "Proactive",
-    "date": "2026-12-07T14:00:00Z",
-    "type": "STORY"
-  },
-  {
-    "title": "The Market's Hidden Weakness Isn't Fixed Yet: 3 Value Stocks With a Higher Floor",
-    "link": "https://www.marketbeat.com/articles/the-markets-hidden-weakness-isnt-fixed-yet-3-value-stocks-with-a-higher-floor/?utm_source=yahoofinance&utm_medium=yahoofinance",
-    "publisher": "MarketBeat",
-    "date": "2026-12-07T13:45:00Z",
-    "type": "STORY"
-  },
-  {
-    "title": "Accenture US boss sacked over relationship with employee",
-    "link": "https://uk.finance.yahoo.com/news/accenture-us-boss-sacked-over-134030664.html",
-    "publisher": "The Telegraph",
-    "date": "2026-12-07T13:40:30Z",
-    "type": "STORY"
-  },
-  {
-    "title": "Accenture US boss sacked over relationship with employee",
-    "link": "https://www.telegraph.co.uk/business/2026/12/07/accenture-us-boss-sacked-over-relationship-with-employee/",
-    "publisher": "The Telegraph",
-    "date": "2026-12-07T13:40:30Z",
     "type": "STORY"
   }
 ]

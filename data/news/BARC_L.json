@@ -1,9 +1,44 @@
 [
   {
-    "title": "Morgan Stanley, Barclays see more Fed rate hikes in 2027 after hawkish policy meeting",
+    "title": "Barclays sees limited upside in facilities services stock despite earnings growth",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/barclays-sees-limited-upside-facilities-072007138.html",
+    "publisher": "Investing.com",
+    "date": "2026-12-11T07:20:07Z",
+    "type": "STORY"
+  },
+  {
+    "title": "Marvell Lost 10% in a Week. Barclays Sees 120% Upside From Here",
+    "link": "https://www.tikr.com/blog/marvell-lost-10-in-a-week-barclays-sees-120-upside-from-here?ref=yahoofinance&tlnk=yf-261211-5g8qf52h",
+    "publisher": "TIKR",
+    "date": "2026-12-11T04:50:28Z",
+    "type": "STORY"
+  },
+  {
+    "title": "Barclays cuts KB Home rating, cites waning catalysts and margin risks",
+    "link": "https://finance.yahoo.com/real-estate/articles/barclays-cuts-kb-home-rating-174414290.html",
+    "publisher": "Investing.com",
+    "date": "2026-12-10T17:44:14Z",
+    "type": "STORY"
+  },
+  {
+    "title": "Boeing Keeps Sliding: Why Barclays Sees 57% Upside",
+    "link": "https://www.tikr.com/blog/boeing-keeps-sliding-why-barclays-sees-54-upside?ref=yahoofinance&tlnk=yf-261210-f7pgm7w3",
+    "publisher": "TIKR",
+    "date": "2026-12-10T15:21:20Z",
+    "type": "STORY"
+  },
+  {
+    "title": "AMD Says AI Chip Demand Is Gated by Supply and Still Expects 80%+ Growth in 2027",
+    "link": "https://247wallst.com/investing/2026/12/10/amd-says-ai-chip-demand-is-gated-by-supply-and-still-expects-80-growth-in-2027/",
+    "publisher": "24/7 Wall St.",
+    "date": "2026-12-10T13:18:50Z",
+    "type": "STORY"
+  },
+  {
+    "title": "Brokerages bump up rate-hike forecasts on hawkish Fed stance",
     "link": "https://finance.yahoo.com/economy/policy/articles/barclays-sees-fed-hiking-rates-051949783.html",
     "publisher": "Reuters",
-    "date": "2026-12-10T08:09:32Z",
+    "date": "2026-12-10T12:07:12Z",
     "type": "STORY"
   },
   {
@@ -32,41 +67,6 @@
     "link": "https://finance.yahoo.com/markets/stocks/articles/servicenow-now-stock-sees-modest-001359935.html",
     "publisher": "Simply Wall St.",
     "date": "2026-12-08T00:13:59Z",
-    "type": "STORY"
-  },
-  {
-    "title": "UK consumer spending lags inflation even as gamers flock to Grand Theft Auto",
-    "link": "https://finance.yahoo.com/economy/articles/uk-consumer-spending-lags-inflation-000933374.html",
-    "publisher": "Reuters",
-    "date": "2026-12-08T00:09:33Z",
-    "type": "STORY"
-  },
-  {
-    "title": "BNY Expands Digital Asset Capabilities: Can It Boost Revenues?",
-    "link": "https://finance.yahoo.com/markets/crypto/articles/bny-expands-digital-asset-capabilities-132300136.html",
-    "publisher": "Zacks",
-    "date": "2026-12-07T13:23:00Z",
-    "type": "STORY"
-  },
-  {
-    "title": "Barclays lists 10 U.S. policy wildcards for 2027",
-    "link": "https://finance.yahoo.com/economy/policy/articles/barclays-lists-10-u-policy-213232956.html",
-    "publisher": "Investing.com",
-    "date": "2026-12-05T21:32:32Z",
-    "type": "STORY"
-  },
-  {
-    "title": "Hormel Foods (HRL) Stock Gets Fair Value Trim As Analysts Debate Margin Recovery",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/hormel-foods-hrl-stock-gets-011309090.html",
-    "publisher": "Simply Wall St.",
-    "date": "2026-12-05T01:13:09Z",
-    "type": "STORY"
-  },
-  {
-    "title": "Meta Stocks Rise 2.11% as Barclays Backs $880 Target on AI Revenue",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/meta-stocks-rise-2-11-190925842.html",
-    "publisher": "GuruFocus.com",
-    "date": "2026-12-04T19:09:25Z",
     "type": "STORY"
   }
 ]

@@ -1,5 +1,12 @@
 [
   {
+    "title": "Financial Services Roundup: Market Talk",
+    "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-ac0398a4?siteid=yhoof2&yptr=yahoo",
+    "publisher": "The Wall Street Journal",
+    "date": "2026-12-10T21:58:00Z",
+    "type": "STORY"
+  },
+  {
     "title": "Munich Re targets €6.4 bln profit in 2027 as earnings growth continues",
     "link": "https://finance.yahoo.com/markets/stocks/articles/munich-targets-6-4-bln-074630243.html",
     "publisher": "Investing.com",
@@ -60,13 +67,6 @@
     "link": "https://finance.yahoo.com/markets/stocks/articles/munich-profit-beats-consensus-p-083015030.html",
     "publisher": "Investing.com",
     "date": "2026-11-12T08:30:15Z",
-    "type": "STORY"
-  },
-  {
-    "title": "Munich Re Posts Profit Decline Despite Lower-Than-Expected Major Losses",
-    "link": "https://www.wsj.com/business/earnings/munich-re-posts-profit-decline-despite-lower-than-expected-major-losses-61427a99?siteid=yhoof2&yptr=yahoo",
-    "publisher": "The Wall Street Journal",
-    "date": "2026-11-12T07:10:00Z",
     "type": "STORY"
   }
 ]
