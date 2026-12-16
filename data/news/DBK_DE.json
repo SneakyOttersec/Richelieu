@@ -1,5 +1,19 @@
 [
   {
+    "title": "The AI trade has entered its ‘reality phase.’ What does that mean?",
+    "link": "https://www.cnn.com/2026/12/15/business/video/ai-bubble-bid-vod-hrzn?cid=external-feeds_iluminar_yahoo",
+    "publisher": "CNN Business",
+    "date": "2026-12-15T22:04:17Z",
+    "type": "VIDEO"
+  },
+  {
+    "title": "Sandoz (SWX:SDZ) Stock Gets Fair Value Boost As Analysts Back Biosimilar Outlook",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/sandoz-swx-sdz-stock-gets-171141370.html",
+    "publisher": "Simply Wall St.",
+    "date": "2026-12-15T17:11:41Z",
+    "type": "STORY"
+  },
+  {
     "title": "Deutsche Bank and BofA Reveal Where the US Stock Market Is Headed in 2027",
     "link": "https://beincrypto.com/wall-street-sp-500-targets-2027/?utm_source=yahoo&utm_medium=syndication",
     "publisher": "BeInCrypto",
@@ -53,20 +67,6 @@
     "link": "https://finance.yahoo.com/markets/stocks/articles/deutsche-bank-sees-inflation-not-091321991.html",
     "publisher": "Investing.com",
     "date": "2026-12-09T09:13:21Z",
-    "type": "STORY"
-  },
-  {
-    "title": "Deutsche Bank says AWS is reasserting its AI edge",
-    "link": "https://www.thestreet.com/investing/stocks/deutsche-bank-says-aws-is-reasserting-its-ai-edge",
-    "publisher": "TheStreet",
-    "date": "2026-12-08T22:17:00Z",
-    "type": "STORY"
-  },
-  {
-    "title": "Survey Finds European Banks Unprepared For Quantum Attacks",
-    "link": "https://www.cryptoprowl.com/releases/survey-finds-european-banks-unprepared-for-quantum-attacks-8281",
-    "publisher": "CryptoProwl",
-    "date": "2026-12-08T14:59:00Z",
     "type": "STORY"
   }
 ]
