@@ -42,13 +42,6 @@
     "type": "VIDEO"
   },
   {
-    "title": "Stocks to Watch Recap: Nvidia, Micron, TSMC",
-    "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/stocks-to-watch-nvidia-tsmc-ionq-KQ9ZHJhRTYCysn16FdBv?siteid=yhoof2&yptr=yahoo",
-    "publisher": "The Wall Street Journal",
-    "date": "2026-12-07T21:42:27Z",
-    "type": "STORY"
-  },
-  {
     "title": "Standard Chartered starts phased recovery after digital outage",
     "link": "https://www.retailbankerinternational.com/news/standard-chartered-digital-outage-recovery/",
     "publisher": "Retail Banker International",
@@ -67,6 +60,13 @@
     "link": "https://finance.yahoo.com/technology/articles/standard-chartered-suspends-digital-banking-174353910.html",
     "publisher": "Investing.com",
     "date": "2026-12-06T17:43:53Z",
+    "type": "STORY"
+  },
+  {
+    "title": "Standard Chartered Halved Its Bitcoin Price Target: Can BTC Reach $100,000 by 2027?",
+    "link": "https://247wallst.com/investing/cryptocurrency/2026/12/06/standard-chartered-halved-its-bitcoin-price-target-can-btc-reach-100000-by-2027/",
+    "publisher": "24/7 Wall St.",
+    "date": "2026-12-06T17:33:16Z",
     "type": "STORY"
   }
 ]

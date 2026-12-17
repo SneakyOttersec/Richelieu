@@ -1,6 +1,48 @@
 [
   {
-    "title": "World stocks fall after losses in major technology stocks deepen on Wall St",
+    "title": "SoftBank Group Stocks Jump 7.23% in Tokyo as AI Holdings Rebound With Chip Shares",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/softbank-group-stocks-jump-7-190128793.html",
+    "publisher": "GuruFocus.com",
+    "date": "2026-12-16T19:01:28Z",
+    "type": "STORY"
+  },
+  {
+    "title": "Market Chatter: OpenAI's Bid for Additional Credit Faces Pushback From Banks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-openai-apos-bid-163310815.html",
+    "publisher": "MT Newswires",
+    "date": "2026-12-16T16:33:10Z",
+    "type": "STORY"
+  },
+  {
+    "title": "Symbotic Is 57% Below Its January High. A Director Who Joined in August Just Bought $3.2 Million of Stock",
+    "link": "https://www.tikr.com/blog/symbotic-is-58-below-its-january-high-a-director-who-joined-in-august-just-bought-3-2-million-of-stock?ref=yahoofinance&tlnk=yf-261216-vhxfj8vf",
+    "publisher": "TIKR",
+    "date": "2026-12-16T15:22:51Z",
+    "type": "STORY"
+  },
+  {
+    "title": "Exclusive: SoftBank-backed Provable adds private trading of tokenized U.S. stocks",
+    "link": "https://finance.yahoo.com/markets/crypto/articles/exclusive-softbank-backed-provable-adds-133109281.html",
+    "publisher": "Investing.com",
+    "date": "2026-12-16T13:31:09Z",
+    "type": "STORY"
+  },
+  {
+    "title": "Arm Sinks 18% in a Month as AI Chips Slide and SoftBank Questions Mount. Time to Buy?",
+    "link": "https://www.tikr.com/blog/arm-sinks-18-in-a-month-as-ai-chips-slide-and-softbank-questions-mount-time-to-buy?ref=yahoofinance&tlnk=yf-261216-vq49rc4h",
+    "publisher": "TIKR",
+    "date": "2026-12-16T12:36:39Z",
+    "type": "STORY"
+  },
+  {
+    "title": "Most Asian Markets Fall Wednesday, Weighed by AI, Interest Rate Concerns",
+    "link": "https://finance.yahoo.com/markets/world-indices/articles/most-asian-markets-fall-wednesday-113248125.html",
+    "publisher": "MT Newswires",
+    "date": "2026-12-16T11:32:48Z",
+    "type": "STORY"
+  },
+  {
+    "title": "Wall Street rallies to its best day in weeks as AI chip stocks lead the way",
     "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-losses-major-042800009.html",
     "publisher": "Associated Press",
     "date": "2026-12-16T04:28:00Z",
@@ -25,48 +67,6 @@
     "link": "https://finance.yahoo.com/markets/stocks/articles/softbank-tse-9434-stock-looks-141337510.html",
     "publisher": "Simply Wall St.",
     "date": "2026-12-15T14:13:37Z",
-    "type": "STORY"
-  },
-  {
-    "title": "SoftBank (TSE:9434) Launches AI INNOVENDOR Brand For Telecom Carriers",
-    "link": "https://finance.yahoo.com/technology/ai/articles/softbank-tse-9434-launches-ai-131117533.html",
-    "publisher": "Simply Wall St.",
-    "date": "2026-12-15T13:11:17Z",
-    "type": "STORY"
-  },
-  {
-    "title": "ClickHouse raises $500m Series E at $25bn valuation",
-    "link": "https://www.verdict.co.uk/clickhouse-raises-500m-series-e/",
-    "publisher": "Verdict",
-    "date": "2026-12-15T10:19:26Z",
-    "type": "STORY"
-  },
-  {
-    "title": "Stocks to Watch Recap: AstraZeneca, Anthropic, Meta Platforms",
-    "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-14-2026/card/stocks-to-watch-astrazeneca-anthropic-trump-media-1SKwTnD3TpFxFVZfGSpW?siteid=yhoof2&yptr=yahoo",
-    "publisher": "The Wall Street Journal",
-    "date": "2026-12-14T22:33:32Z",
-    "type": "STORY"
-  },
-  {
-    "title": "SoftBank (TSE:9984) Stock May Be 27% Undervalued As Credit Risk Climbs",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/softbank-tse-9984-stock-may-191029087.html",
-    "publisher": "Simply Wall St.",
-    "date": "2026-12-14T19:10:29Z",
-    "type": "STORY"
-  },
-  {
-    "title": "SoftBank Just Set Up a $311 Million Deal Against Its Symbotic Stake",
-    "link": "https://247wallst.com/investing/2026/12/14/softbank-just-set-up-a-311-million-deal-against-its-symbotic-stake/",
-    "publisher": "24/7 Wall St.",
-    "date": "2026-12-14T14:37:18Z",
-    "type": "STORY"
-  },
-  {
-    "title": "OpenAI’s New Model Gets Positive Feedback After Financial Setbacks",
-    "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-14-2026/card/openai-s-new-model-gets-positive-feedback-after-financial-setbacks-INIrEjgh2zsTenhd2yVf?siteid=yhoof2&yptr=yahoo",
-    "publisher": "The Wall Street Journal",
-    "date": "2026-12-14T11:45:16Z",
     "type": "STORY"
   }
 ]
