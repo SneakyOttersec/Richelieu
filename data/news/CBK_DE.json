@@ -7,13 +7,6 @@
     "type": "STORY"
   },
   {
-    "title": "U.S. Treasury Yields Higher Before Shortened Holiday Week",
-    "link": "https://www.wsj.com/finance/jgbs-fall-ahead-of-boj-meeting-outcome-dff7ba24?siteid=yhoof2&yptr=yahoo",
-    "publisher": "The Wall Street Journal",
-    "date": "2026-12-18T16:00:00Z",
-    "type": "STORY"
-  },
-  {
     "title": "Commerzbank Says Treasuries Pare Losses, US Equity Futures Lower, Oil Prices Stabilize",
     "link": "https://finance.yahoo.com/economy/policy/articles/commerzbank-says-treasuries-pare-losses-112838396.html",
     "publisher": "MT Newswires",
@@ -67,6 +60,13 @@
     "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-3e6a4ae0?siteid=yhoof2&yptr=yahoo",
     "publisher": "The Wall Street Journal",
     "date": "2026-12-09T22:04:00Z",
+    "type": "STORY"
+  },
+  {
+    "title": "Commerzbank Says Treasuries Pare Losses, US Equity Futures Lower, Oil Recovers Ahead of Fed Decision",
+    "link": "https://finance.yahoo.com/economy/policy/articles/commerzbank-says-treasuries-pare-losses-112350457.html",
+    "publisher": "MT Newswires",
+    "date": "2026-12-09T11:23:50Z",
     "type": "STORY"
   }
 ]

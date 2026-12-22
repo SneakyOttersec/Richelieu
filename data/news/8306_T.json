@@ -21,13 +21,6 @@
     "type": "STORY"
   },
   {
-    "title": "U.S. Treasury Yields Higher As Import Prices Rise, Housing Starts Remain Weak",
-    "link": "https://www.wsj.com/finance/jgb-futures-fall-tracking-declines-in-treasurys-9d4686e4?siteid=yhoof2&yptr=yahoo",
-    "publisher": "The Wall Street Journal",
-    "date": "2026-12-17T15:23:00Z",
-    "type": "STORY"
-  },
-  {
     "title": "Japan’s Biggest Banks To Launch Stablecoin Trading",
     "link": "https://www.cryptoprowl.com/releases/japans-biggest-banks-to-launch-stablecoin-trading-8429",
     "publisher": "CryptoProwl",
@@ -49,13 +42,6 @@
     "type": "STORY"
   },
   {
-    "title": "The WSJ Dollar Index Rises 0.03% to 100.33",
-    "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-7276e2d8?siteid=yhoof2&yptr=yahoo",
-    "publisher": "The Wall Street Journal",
-    "date": "2026-12-15T22:21:00Z",
-    "type": "STORY"
-  },
-  {
     "title": "Mitsubishi UFJ (MUFG) is a Top Dividend Stock Right Now: Should You Buy?",
     "link": "https://finance.yahoo.com/markets/stocks/articles/mitsubishi-ufj-mufg-top-dividend-154503976.html",
     "publisher": "Zacks",
@@ -67,6 +53,20 @@
     "link": "https://247wallst.com/investing/2026/12/15/coreweave-just-borrowed-4-3-billion-at-half-its-junk-bond-rate/",
     "publisher": "24/7 Wall St.",
     "date": "2026-12-15T13:52:56Z",
+    "type": "STORY"
+  },
+  {
+    "title": "Anthropic is joining the Nasdaq-100, and CoreWeave is getting kicked out",
+    "link": "https://finance.yahoo.com/video/anthropic-is-joining-the-nasdaq-100-and-coreweave-is-getting-kicked-out-151705858.html",
+    "publisher": "Yahoo Finance Video",
+    "date": "2026-12-14T15:17:05Z",
+    "type": "VIDEO"
+  },
+  {
+    "title": "BoC, Fed Set to Raise Rates in Tandem, Risks Tilted Toward Further Canadian Dollar Weakness, MUFG Says",
+    "link": "https://finance.yahoo.com/economy/policy/articles/boc-fed-set-raise-rates-115824738.html",
+    "publisher": "MT Newswires",
+    "date": "2026-12-09T11:58:24Z",
     "type": "STORY"
   }
 ]

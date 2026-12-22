@@ -49,13 +49,6 @@
     "type": "STORY"
   },
   {
-    "title": "German auto suppliers branch out as crisis deepens",
-    "link": "https://finance.yahoo.com/economy/articles/german-auto-suppliers-branch-crisis-064321598.html",
-    "publisher": "AFP",
-    "date": "2026-11-19T06:43:21Z",
-    "type": "STORY"
-  },
-  {
     "title": "Volkswagen’s Owners Are Losing Patience With the Old German Auto Playbook",
     "link": "https://app.moby.co/home/news/news-volkswagens-owners-are-losing-patience-with-the-old-german-auto-playbook?utm_source=yahoo_finance&utm_medium=rss",
     "publisher": "Moby",
@@ -67,6 +60,13 @@
     "link": "https://www.just-auto.com/news/porsche-se-urges-volkswagen-to-accelerate-overhaul-as-earnings-drop/",
     "publisher": "Just Auto",
     "date": "2026-11-11T15:19:48Z",
+    "type": "STORY"
+  },
+  {
+    "title": "Volkswagen Backer Porsche SE Urges Faster Cost Cuts as Losses Mount",
+    "link": "https://www.wsj.com/business/earnings/volkswagen-backer-porsche-se-urges-faster-cost-cuts-as-losses-mount-152e5422?siteid=yhoof2&yptr=yahoo",
+    "publisher": "The Wall Street Journal",
+    "date": "2026-11-10T08:50:00Z",
     "type": "STORY"
   }
 ]

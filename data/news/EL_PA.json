@@ -42,13 +42,6 @@
     "type": "STORY"
   },
   {
-    "title": "Giorgio Armani Sells 15% Stake to L’Oreal, EssilorLuxottica, Heirs Following Designer’s Death Last Year",
-    "link": "https://www.wsj.com/business/retail/giorgio-armani-sells-15-stake-to-loreal-essilorluxottica-heirs-following-designers-death-last-year-61a0eb22?siteid=yhoof2&yptr=yahoo",
-    "publisher": "The Wall Street Journal",
-    "date": "2026-12-16T17:57:00Z",
-    "type": "STORY"
-  },
-  {
     "title": "Giorgio Armani Foundation, L’Oréal, EssilorLuxottica, Heirs Reach Sale Agreement",
     "link": "https://wwd.com/business-news/business-features/giorgio-armani-foundation-loreal-essilorluxottica-heirs-sale-1239501527/",
     "publisher": "WWD",
@@ -67,6 +60,13 @@
     "link": "https://www.retail-insight-network.com/news/armani-sell-initial-15-stake/",
     "publisher": "Retail Insight Network",
     "date": "2026-12-14T15:24:18Z",
+    "type": "STORY"
+  },
+  {
+    "title": "What Investors Got Wrong About EssilorLuxottica Before The Drop",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/investors-got-wrong-essilorluxottica-drop-151315996.html",
+    "publisher": "Simply Wall St.",
+    "date": "2026-12-02T15:13:15Z",
     "type": "STORY"
   }
 ]
