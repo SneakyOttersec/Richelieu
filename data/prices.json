@@ -1,590 +1,597 @@
 {
   "VOO": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 8029250,
+    "price": 665.01,
+    "change": -5.85,
+    "change_pct": -0.87,
+    "volume": 8046000,
+    "currency": "USD"
+  },
+  "VTI": {
+    "price": 356.39,
+    "change": -3.13,
+    "change_pct": -0.87,
+    "volume": 5632300,
     "currency": "USD"
   },
   "QQQ": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 33883396,
+    "price": 662.52,
+    "change": -7.11,
+    "change_pct": -1.06,
+    "volume": 34248100,
     "currency": "USD"
   },
   "VEA": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 15675073,
+    "price": 65.31,
+    "change": -0.31,
+    "change_pct": -0.47,
+    "volume": 15843000,
     "currency": "USD"
   },
   "IEFA": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 14582498,
+    "price": 92.27,
+    "change": -0.39,
+    "change_pct": -0.42,
+    "volume": 14582500,
     "currency": "USD"
   },
   "VUG": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 8459477,
+    "price": 81.3,
+    "change": -0.84,
+    "change_pct": -1.02,
+    "volume": 8461300,
     "currency": "USD"
   },
   "VTV": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 2694693,
+    "price": 219.47,
+    "change": -1.71,
+    "change_pct": -0.77,
+    "volume": 2695600,
     "currency": "USD"
   },
   "GLD": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 6111745,
+    "price": 326.88,
+    "change": 4.65,
+    "change_pct": 1.44,
+    "volume": 6405500,
     "currency": "USD"
   },
   "BND": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 15280791,
+    "price": 70.1,
+    "change": -0.55,
+    "change_pct": -0.78,
+    "volume": 15330000,
     "currency": "USD"
   },
   "IEMG": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 14412092,
+    "price": 68.72,
+    "change": 0.08,
+    "change_pct": 0.12,
+    "volume": 14413000,
     "currency": "USD"
   },
   "MC.PA": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
+    "price": 367.45,
+    "change": -3.3,
+    "change_pct": -0.89,
     "volume": 194786,
     "currency": "EUR"
   },
   "RMS.PA": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
+    "price": 1193.5,
+    "change": -7.0,
+    "change_pct": -0.58,
     "volume": 33318,
     "currency": "EUR"
   },
   "OR.PA": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
+    "price": 452.5,
+    "change": -1.0,
+    "change_pct": -0.22,
     "volume": 146706,
     "currency": "EUR"
   },
   "SU.PA": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
+    "price": 237.75,
+    "change": 0.2,
+    "change_pct": 0.08,
     "volume": 242480,
     "currency": "EUR"
   },
   "SAF.PA": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
+    "price": 328.7,
+    "change": -2.0,
+    "change_pct": -0.6,
     "volume": 172648,
     "currency": "EUR"
   },
   "TTE.PA": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
+    "price": 80.45,
+    "change": 0.66,
+    "change_pct": 0.83,
     "volume": 2288652,
     "currency": "EUR"
   },
   "EL.PA": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
+    "price": 156.85,
+    "change": -0.8,
+    "change_pct": -0.51,
     "volume": 145908,
     "currency": "EUR"
   },
   "BNP.PA": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
+    "price": 96.64,
+    "change": -0.39,
+    "change_pct": -0.4,
     "volume": 644873,
     "currency": "EUR"
   },
   "AI.PA": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
+    "price": 185.84,
+    "change": -0.6,
+    "change_pct": -0.32,
     "volume": 458415,
     "currency": "EUR"
   },
   "SAN.PA": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
+    "price": 100.78,
+    "change": 0.22,
+    "change_pct": 0.22,
     "volume": 1078707,
     "currency": "EUR"
   },
   "CDI.PA": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
+    "price": 423.0,
+    "change": 0.2,
+    "change_pct": 0.05,
     "volume": 2309,
     "currency": "EUR"
   },
   "CS.PA": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
+    "price": 49.02,
+    "change": -0.06,
+    "change_pct": -0.12,
     "volume": 940141,
     "currency": "EUR"
   },
   "DG.PA": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
+    "price": 115.3,
+    "change": -1.25,
+    "change_pct": -1.07,
     "volume": 275565,
     "currency": "EUR"
   },
   "ENGI.PA": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
+    "price": 26.4,
+    "change": -0.18,
+    "change_pct": -0.68,
     "volume": 1326299,
     "currency": "EUR"
   },
   "ACA.PA": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 1339860,
+    "price": 15.9,
+    "change": -0.01,
+    "change_pct": -0.03,
+    "volume": 1345417,
     "currency": "EUR"
   },
   "GLE.PA": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
+    "price": 70.82,
+    "change": -0.47,
+    "change_pct": -0.66,
     "volume": 604566,
     "currency": "EUR"
   },
   "HO.PA": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
+    "price": 288.7,
+    "change": 0.6,
+    "change_pct": 0.21,
     "volume": 99193,
     "currency": "EUR"
   },
   "ORA.PA": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
+    "price": 17.29,
+    "change": 0.02,
+    "change_pct": 0.09,
     "volume": 934010,
     "currency": "EUR"
   },
   "BN.PA": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
+    "price": 66.26,
+    "change": -0.18,
+    "change_pct": -0.27,
     "volume": 304018,
     "currency": "EUR"
   },
   "SGO.PA": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
+    "price": 72.36,
+    "change": -0.84,
+    "change_pct": -1.15,
     "volume": 502397,
     "currency": "EUR"
   },
   "LR.PA": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
+    "price": 138.45,
+    "change": 0.45,
+    "change_pct": 0.33,
     "volume": 126330,
     "currency": "EUR"
   },
   "KER.PA": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
+    "price": 145.42,
+    "change": -1.64,
+    "change_pct": -1.12,
     "volume": 212561,
     "currency": "EUR"
   },
   "AM.PA": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
+    "price": 373.8,
+    "change": 1.0,
+    "change_pct": 0.27,
     "volume": 14019,
     "currency": "EUR"
   },
   "VIE.PA": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
+    "price": 35.49,
+    "change": -0.22,
+    "change_pct": -0.62,
     "volume": 496460,
     "currency": "EUR"
   },
   "ML.PA": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
+    "price": 32.8,
+    "change": -0.09,
+    "change_pct": -0.27,
     "volume": 410133,
     "currency": "EUR"
   },
   "NVDA": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 139787428,
+    "price": 134.85,
+    "change": -1.82,
+    "change_pct": -1.33,
+    "volume": 140789800,
     "currency": "USD"
   },
   "AAPL": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 26226685,
+    "price": 337.33,
+    "change": -2.65,
+    "change_pct": -0.78,
+    "volume": 26279100,
     "currency": "USD"
   },
   "GOOGL": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 20620335,
+    "price": 281.25,
+    "change": -0.8,
+    "change_pct": -0.28,
+    "volume": 20826300,
     "currency": "USD"
   },
   "MSFT": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 14545148,
+    "price": 457.31,
+    "change": -4.86,
+    "change_pct": -1.05,
+    "volume": 14573500,
     "currency": "USD"
   },
   "AMZN": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 24728419,
+    "price": 270.02,
+    "change": -1.82,
+    "change_pct": -0.67,
+    "volume": 24761700,
     "currency": "USD"
   },
   "META": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 14042412,
+    "price": 703.13,
+    "change": -2.06,
+    "change_pct": -0.29,
+    "volume": 14051700,
     "currency": "USD"
   },
   "TSLA": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 24078697,
+    "price": 389.99,
+    "change": 2.45,
+    "change_pct": 0.63,
+    "volume": 24193400,
     "currency": "USD"
   },
   "AVGO": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 14133989,
+    "price": 386.85,
+    "change": -6.84,
+    "change_pct": -1.74,
+    "volume": 14154300,
     "currency": "USD"
   },
   "BRK-B": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 3524014,
+    "price": 587.01,
+    "change": -4.35,
+    "change_pct": -0.74,
+    "volume": 3572000,
     "currency": "USD"
   },
   "WMT": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 10922076,
+    "price": 123.21,
+    "change": -0.09,
+    "change_pct": -0.07,
+    "volume": 10929600,
     "currency": "USD"
   },
   "LLY": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 1824855,
+    "price": 1326.73,
+    "change": -12.52,
+    "change_pct": -0.93,
+    "volume": 1827600,
     "currency": "USD"
   },
   "JPM": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 5128966,
+    "price": 305.29,
+    "change": -2.93,
+    "change_pct": -0.95,
+    "volume": 5365600,
     "currency": "USD"
   },
   "XOM": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 21993406,
+    "price": 163.73,
+    "change": 1.92,
+    "change_pct": 1.19,
+    "volume": 22163400,
     "currency": "USD"
   },
   "V": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 7152419,
+    "price": 434.24,
+    "change": -8.87,
+    "change_pct": -2.0,
+    "volume": 7155000,
     "currency": "USD"
   },
   "JNJ": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 4575002,
+    "price": 257.09,
+    "change": -0.84,
+    "change_pct": -0.33,
+    "volume": 4583700,
     "currency": "USD"
   },
   "MU": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 26527114,
+    "price": 680.03,
+    "change": -18.19,
+    "change_pct": -2.61,
+    "volume": 26664600,
     "currency": "USD"
   },
   "MA": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 3784114,
+    "price": 663.6,
+    "change": -12.92,
+    "change_pct": -1.91,
+    "volume": 3811400,
     "currency": "USD"
   },
   "COST": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 1015660,
+    "price": 1051.37,
+    "change": -2.46,
+    "change_pct": -0.23,
+    "volume": 1022800,
     "currency": "USD"
   },
   "ORCL": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 19413317,
+    "price": 111.04,
+    "change": -2.38,
+    "change_pct": -2.1,
+    "volume": 19478300,
     "currency": "USD"
   },
   "ABBV": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 3660957,
+    "price": 290.78,
+    "change": -1.21,
+    "change_pct": -0.41,
+    "volume": 3663400,
     "currency": "USD"
   },
   "PG": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 5555926,
+    "price": 172.63,
+    "change": -1.22,
+    "change_pct": -0.7,
+    "volume": 5561700,
     "currency": "USD"
   },
   "BAC": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 19337601,
+    "price": 46.49,
+    "change": -0.21,
+    "change_pct": -0.45,
+    "volume": 19404500,
     "currency": "USD"
   },
   "HD": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 3245801,
+    "price": 319.86,
+    "change": -4.63,
+    "change_pct": -1.43,
+    "volume": 3247700,
     "currency": "USD"
   },
   "CVX": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 12344837,
+    "price": 215.87,
+    "change": 2.75,
+    "change_pct": 1.29,
+    "volume": 12624200,
     "currency": "USD"
   },
   "GE": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 3542519,
+    "price": 340.96,
+    "change": -10.47,
+    "change_pct": -2.98,
+    "volume": 3675100,
     "currency": "USD"
   },
   "HSBA.L": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 12478924,
+    "price": 1215.6,
+    "change": -1.4,
+    "change_pct": -0.12,
+    "volume": 12479559,
     "currency": "GBP"
   },
   "AZN.L": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 528863,
+    "price": 13874.0,
+    "change": 20.0,
+    "change_pct": 0.14,
+    "volume": 529261,
     "currency": "GBP"
   },
   "SHEL.L": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 4077813,
+    "price": 3924.0,
+    "change": 37.5,
+    "change_pct": 0.96,
+    "volume": 4077924,
     "currency": "GBP"
   },
   "RIO.L": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 1241886,
+    "price": 6138.0,
+    "change": 93.0,
+    "change_pct": 1.54,
+    "volume": 1324894,
     "currency": "GBP"
   },
   "ULVR.L": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 1765062,
+    "price": 5074.0,
+    "change": -36.0,
+    "change_pct": -0.7,
+    "volume": 1767374,
     "currency": "GBP"
   },
   "RR.L": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 5336293,
+    "price": 1478.0,
+    "change": -18.6,
+    "change_pct": -1.24,
+    "volume": 5336589,
     "currency": "GBP"
   },
   "BATS.L": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 1492798,
+    "price": 4566.0,
+    "change": -1.0,
+    "change_pct": -0.02,
+    "volume": 1492938,
     "currency": "GBP"
   },
   "ARM": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 2719916,
+    "price": 171.56,
+    "change": -3.84,
+    "change_pct": -2.19,
+    "volume": 2723600,
     "currency": "GBP"
   },
   "GSK.L": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 1532514,
+    "price": 1917.5,
+    "change": -5.0,
+    "change_pct": -0.26,
+    "volume": 1532616,
     "currency": "GBP"
   },
   "BP.L": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 15948987,
+    "price": 582.4,
+    "change": 6.7,
+    "change_pct": 1.16,
+    "volume": 16083879,
     "currency": "GBP"
   },
   "NG.L": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 2075358,
+    "price": 1260.5,
+    "change": -4.0,
+    "change_pct": -0.32,
+    "volume": 2075476,
     "currency": "GBP"
   },
   "BARC.L": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 9122839,
+    "price": 408.6,
+    "change": -1.55,
+    "change_pct": -0.38,
+    "volume": 9122941,
     "currency": "GBP"
   },
   "LLOY.L": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 23074633,
+    "price": 94.64,
+    "change": -0.32,
+    "change_pct": -0.34,
+    "volume": 23074639,
     "currency": "GBP"
   },
   "BA.L": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 1632000,
+    "price": 2175.0,
+    "change": 10.0,
+    "change_pct": 0.46,
+    "volume": 1632132,
     "currency": "GBP"
   },
   "NWG.L": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 3772056,
+    "price": 599.4,
+    "change": -1.4,
+    "change_pct": -0.23,
+    "volume": 3772131,
     "currency": "GBP"
   },
   "REL.L": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 1706196,
+    "price": 3354.0,
+    "change": -29.0,
+    "change_pct": -0.86,
+    "volume": 1710584,
     "currency": "GBP"
   },
   "LSEG.L": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 300875,
+    "price": 11085.0,
+    "change": 25.0,
+    "change_pct": 0.23,
+    "volume": 300893,
     "currency": "GBP"
   },
   "ANTO.L": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 1285903,
+    "price": 3083.0,
+    "change": 181.0,
+    "change_pct": 6.24,
+    "volume": 1285928,
     "currency": "GBP"
   },
   "STAN.L": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 2192964,
+    "price": 1912.5,
+    "change": 7.0,
+    "change_pct": 0.37,
+    "volume": 2192973,
     "currency": "GBP"
   },
   "RKT.L": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 744857,
+    "price": 5122.0,
+    "change": -44.0,
+    "change_pct": -0.85,
+    "volume": 744918,
     "currency": "GBP"
   },
   "AAL.L": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 3043427,
+    "price": 3355.0,
+    "change": 154.0,
+    "change_pct": 4.81,
+    "volume": 3043676,
     "currency": "GBP"
   },
   "CPG.L": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 829244,
+    "price": 36.46,
+    "change": -0.06,
+    "change_pct": -0.16,
+    "volume": 830033,
     "currency": "GBP"
   },
   "DGE.L": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 2523940,
+    "price": 1889.5,
+    "change": -21.0,
+    "change_pct": -1.1,
+    "volume": 2524026,
     "currency": "GBP"
   },
   "GLEN.L": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 23178194,
+    "price": 517.9,
+    "change": 26.65,
+    "change_pct": 5.42,
+    "volume": 23179947,
     "currency": "GBP"
   },
   "III.L": {
-    "price": NaN,
-    "change": NaN,
-    "change_pct": NaN,
-    "volume": 649257,
+    "price": 2657.0,
+    "change": -38.0,
+    "change_pct": -1.41,
+    "volume": 649272,
     "currency": "GBP"
   },
   "SAP.DE": {
@@ -1109,175 +1116,175 @@
     "price": 259.7,
     "change": -2.94,
     "change_pct": -1.12,
-    "volume": 2309648,
+    "volume": 2317800,
     "currency": "CAD"
   },
   "TD.TO": {
     "price": 156.79,
     "change": -1.15,
     "change_pct": -0.73,
-    "volume": 3710336,
+    "volume": 3710300,
     "currency": "CAD"
   },
   "SHOP.TO": {
     "price": 249.12,
     "change": -4.84,
     "change_pct": -1.91,
-    "volume": 837496,
+    "volume": 843500,
     "currency": "CAD"
   },
   "AEM.TO": {
     "price": 239.85,
     "change": 3.47,
     "change_pct": 1.47,
-    "volume": 410731,
+    "volume": 418500,
     "currency": "CAD"
   },
   "ENB.TO": {
     "price": 70.3,
     "change": -0.83,
     "change_pct": -1.17,
-    "volume": 2925657,
+    "volume": 2977900,
     "currency": "CAD"
   },
   "BMO.TO": {
     "price": 211.54,
     "change": -2.35,
     "change_pct": -1.1,
-    "volume": 1143205,
+    "volume": 1152400,
     "currency": "CAD"
   },
   "BN.TO": {
     "price": 60.0,
     "change": -1.38,
     "change_pct": -2.25,
-    "volume": 1629427,
+    "volume": 1638000,
     "currency": "CAD"
   },
   "CM.TO": {
     "price": 148.4,
     "change": -1.75,
     "change_pct": -1.17,
-    "volume": 2601992,
+    "volume": 2616400,
     "currency": "CAD"
   },
   "BNS.TO": {
     "price": 115.08,
     "change": -1.15,
     "change_pct": -0.99,
-    "volume": 4107151,
+    "volume": 4125700,
     "currency": "CAD"
   },
   "CNR.TO": {
     "price": 176.27,
     "change": -2.32,
     "change_pct": -1.3,
-    "volume": 697102,
+    "volume": 705500,
     "currency": "CAD"
   },
   "ABX.TO": {
     "price": 50.43,
     "change": 0.66,
     "change_pct": 1.33,
-    "volume": 2010190,
+    "volume": 2010400,
     "currency": "CAD"
   },
   "BAM.TO": {
     "price": 73.3,
     "change": -1.21,
     "change_pct": -1.62,
-    "volume": 416754,
+    "volume": 417400,
     "currency": "CAD"
   },
   "CP.TO": {
     "price": 132.09,
-    "change": -1.6,
-    "change_pct": -1.2,
-    "volume": 1398022,
+    "change": -1.33,
+    "change_pct": -1.0,
+    "volume": 1412400,
     "currency": "CAD"
   },
   "WPM.TO": {
     "price": 194.36,
     "change": 2.82,
     "change_pct": 1.47,
-    "volume": 463688,
+    "volume": 463700,
     "currency": "CAD"
   },
   "SU.TO": {
     "price": 99.62,
     "change": 0.77,
     "change_pct": 0.78,
-    "volume": 1459083,
+    "volume": 1470200,
     "currency": "CAD"
   },
   "NTR.TO": {
     "price": 95.26,
-    "change": -0.27,
-    "change_pct": -0.28,
-    "volume": 5916577,
+    "change": 0.52,
+    "change_pct": 0.55,
+    "volume": 5921700,
     "currency": "CAD"
   },
   "TRP.TO": {
     "price": 97.48,
-    "change": -1.54,
-    "change_pct": -1.56,
-    "volume": 8257904,
+    "change": -0.66,
+    "change_pct": -0.67,
+    "volume": 8261500,
     "currency": "CAD"
   },
   "MFC.TO": {
     "price": 58.24,
     "change": -0.61,
     "change_pct": -1.04,
-    "volume": 2363176,
+    "volume": 2370600,
     "currency": "CAD"
   },
   "IMO.TO": {
     "price": 173.36,
     "change": 1.46,
     "change_pct": 0.85,
-    "volume": 292137,
+    "volume": 297400,
     "currency": "CAD"
   },
   "ATD.TO": {
     "price": 88.5,
     "change": -0.91,
     "change_pct": -1.02,
-    "volume": 862672,
+    "volume": 872200,
     "currency": "CAD"
   },
   "L.TO": {
     "price": 70.6,
     "change": -0.63,
     "change_pct": -0.88,
-    "volume": 588010,
+    "volume": 594800,
     "currency": "CAD"
   },
   "NA.TO": {
     "price": 205.6,
     "change": -2.97,
     "change_pct": -1.42,
-    "volume": 1277455,
+    "volume": 1277500,
     "currency": "CAD"
   },
   "FNV.TO": {
     "price": 364.83,
     "change": 2.73,
     "change_pct": 0.75,
-    "volume": 169748,
+    "volume": 173700,
     "currency": "CAD"
   },
   "CCO.TO": {
     "price": 95.35,
     "change": 0.84,
     "change_pct": 0.89,
-    "volume": 681159,
+    "volume": 687000,
     "currency": "CAD"
   },
   "TRI.TO": {
     "price": 146.2,
     "change": -1.39,
     "change_pct": -0.94,
-    "volume": 285263,
+    "volume": 285600,
     "currency": "CAD"
   }
 }
